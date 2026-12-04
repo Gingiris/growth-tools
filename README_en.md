@@ -137,6 +137,7 @@
 | Tool | Description | Pricing | Link |
 |:-----|:------------|:--------|:-----|
 | **Gamma** | AI presentation & document | Freemium | [gamma.app](https://gamma.app/) |
+| **Orkas** | Desktop AI workspace for creating editable launch presentations and short product videos. | Freemium | [orkas.ai](https://orkas.ai/?source=gh_gingiris_growth) |
 | **Tome** | AI storytelling | Freemium | [tome.app](https://tome.app/) |
 | **Capcut** | Video editing | Free | [capcut.com](https://www.capcut.com/) |
 | **Canva** | Design for non-designers | Freemium | [canva.com](https://www.canva.com/) |
