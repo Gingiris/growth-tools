@@ -139,6 +139,7 @@
 | **Gamma** | AI presentation & document | Freemium | [gamma.app](https://gamma.app/) |
 | **Tome** | AI storytelling | Freemium | [tome.app](https://tome.app/) |
 | **Capcut** | Video editing | Free | [capcut.com](https://www.capcut.com/) |
+| **TTSKit** | Free local browser TTS & 43-language AI voice studio | Freemium | [ttskit.com](https://ttskit.com/) |
 | **Canva** | Design for non-designers | Freemium | [canva.com](https://www.canva.com/) |
 | **VEED** | Online video editor | Freemium | [veed.io](https://www.veed.io/) |
 
