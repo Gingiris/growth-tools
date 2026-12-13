@@ -247,6 +247,7 @@ If this resource saves you time or helps you grow — a GitHub Star ⭐ helps ot
 | **Reddit Soft-Sell Agent** | AI Agent: 去掉营销味改写内容 | 20 free credits | [Leapility](https://leapility.com/?agent=i-c0aezfsqhrdl) |
 | **Reddit User Pain Points** | AI Agent: 抓取分析用户痛点 | Free | [Leapility](https://leapility.com/share/agent/i-6nto7kumdswl) |
 | **Reddit List** | 高质量 Reddit 社区目录 | Free | [reddit-list.com](https://www.reddit-list.com/en) |
+| **SeedTopic** | 出海品牌自助 Reddit 营销与版规预检平台，支持登出态公网核验与 48 小时删帖自动退分 | Pay-as-you-go ($18+) | [seedtopic.com](https://seedtopic.com/home) |
 
 > 💡 **发帖时机**: HackerNews 北京时间晚上 6-8 点发比较好
 

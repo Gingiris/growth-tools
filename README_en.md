@@ -88,6 +88,7 @@
 | **Later for Reddit** | Reddit scheduling tool | Free | [laterforreddit.com](https://laterforreddit.com/) |
 | **Redditmetis** | Reddit user analytics | Free | [redditmetis.com](https://redditmetis.com/) |
 | **Subreddit Stats** | Subreddit analytics | Free | [subredditstats.com](https://subredditstats.com/) |
+| **SeedTopic** | Self-serve Reddit marketing platform with subreddit rule pre-check, logged-out verification & 48h auto-refund | Pay-as-you-go ($18+) | [seedtopic.com](https://seedtopic.com/en/home) |
 
 ---
 
