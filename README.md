@@ -334,6 +334,7 @@ If this resource saves you time or helps you grow — a GitHub Star ⭐ helps ot
 | **Prolific** | 海外用户调研平台 | Paid | [prolific.com](https://www.prolific.com/) |
 | **Qwoted** | 媒体资源平台 | Freemium | [qwoted.com](https://www.qwoted.com/) |
 | **RapidAPI** | API 集成市场 | Freemium | [rapidapi.com](https://rapidapi.com/) |
+| ReMynd | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | Freemium | [remyndai.com](https://remyndai.com) |
 
 ---
 
